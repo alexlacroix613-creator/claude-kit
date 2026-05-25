@@ -1,0 +1,17 @@
+{
+  "name": "claude-kit",
+  "owner": {
+    "name": "Alex Lacroix"
+  },
+  "plugins": [
+    {
+      "name": "codemaster",
+      "source": "./plugins/codemaster",
+      "description": "Two meta-skills that change how Claude works with you: caveman (ultra-terse replies, ~75% fewer tokens) and grill-me (relentless plan interview before you build).",
+      "version": "0.1.0",
+      "author": {
+        "name": "Alex Lacroix"
+      }
+    }
+  ]
+}

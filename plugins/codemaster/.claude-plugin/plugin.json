@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "codemaster",
+  "displayName": "Codemaster",
+  "version": "0.1.0",
+  "description": "Two meta-skills that change how Claude works with you: caveman (ultra-terse replies, ~75% fewer tokens) and grill-me (relentless plan interview before you build).",
+  "author": {
+    "name": "Alex Lacroix"
+  },
+  "license": "MIT",
+  "keywords": ["communication", "planning", "workflow", "tokens"]
+}
