@@ -2,11 +2,11 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "codemaster",
   "displayName": "Codemaster",
-  "version": "0.1.0",
-  "description": "Two meta-skills that change how Claude works with you: caveman (ultra-terse replies, ~75% fewer tokens) and grill-me (relentless plan interview before you build).",
+  "version": "0.2.0",
+  "description": "Meta-skills that change how Claude works with you: caveman (ultra-terse replies, ~75% fewer tokens), grill-me (relentless plan interview before you build), and counsel (a parallel board of advisors — standing seven plus topic-specific guests — that stress-tests any decision).",
   "author": {
     "name": "Alex Lacroix"
   },
   "license": "MIT",
-  "keywords": ["communication", "planning", "workflow", "tokens"]
+  "keywords": ["communication", "planning", "workflow", "tokens", "decision-making"]
 }

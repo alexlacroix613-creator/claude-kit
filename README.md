@@ -2,8 +2,8 @@
 
 Three add-ons that make Claude Code work better. Built by Alex.
 
-Two of them install in about two minutes by pasting two lines into Claude Code.
-The third (dream-machine) is a bit more technical and optional — details at the bottom.
+The skills install in about two minutes by pasting two lines into Claude Code.
+dream-machine is a bit more technical and optional — details at the bottom.
 
 ---
 
@@ -13,11 +13,12 @@ The third (dream-machine) is a bit more technical and optional — details at th
 |---|---|---|
 | **caveman** | Makes Claude answer in short, no-fluff bursts. Same information, way fewer words — and ~75% cheaper on tokens. Great when you just want the answer. | Type `/codemaster:caveman` |
 | **grill-me** | Before you build something, Claude interviews you one question at a time until the plan is airtight. Catches the holes before you waste time. | Type `/codemaster:grill-me` |
+| **counsel** | Convene a board of advisors on any decision — a standing seven (Contrarian, First-Principles, Steve Jobs, Ben Horowitz, and more) plus topic-specific guests Claude suggests and you pick. They debate in parallel; you decide. | Type `/codemaster:counsel` |
 | **dream-machine** | A background "health check" that keeps your Claude setup from quietly going dumb over time. *(Optional, more technical — see bottom.)* | Runs on its own |
 
 ---
 
-## Install the two skills (caveman + grill-me)
+## Install the skills (caveman + grill-me + counsel)
 
 Open Claude Code and paste these **two lines**, one at a time:
 
@@ -29,12 +30,13 @@ Open Claude Code and paste these **two lines**, one at a time:
 /plugin install codemaster@claude-kit
 ```
 
-That's it. You now have `/codemaster:caveman` and `/codemaster:grill-me`.
+That's it. You now have `/codemaster:caveman`, `/codemaster:grill-me`, and `/codemaster:counsel`.
 
 ### Using them
 
 - **Want short answers?** Type `/codemaster:caveman`. Claude stays terse until you say "stop caveman" or "normal mode."
 - **About to plan a project?** Type `/codemaster:grill-me`, then describe what you want to build. Claude will ask you sharp questions one at a time.
+- **Facing a hard decision?** Type `/codemaster:counsel`, then describe the call. Claude convenes a board of advisors — asks whether to add topic-specific guests, suggests a few you can pick from, then has them all weigh in before you decide.
 
 ### Updating later
 

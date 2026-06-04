@@ -7,8 +7,8 @@
     {
       "name": "codemaster",
       "source": "./plugins/codemaster",
-      "description": "Two meta-skills that change how Claude works with you: caveman (ultra-terse replies, ~75% fewer tokens) and grill-me (relentless plan interview before you build).",
-      "version": "0.1.0",
+      "description": "Meta-skills that change how Claude works with you: caveman (ultra-terse replies, ~75% fewer tokens), grill-me (relentless plan interview before you build), and counsel (a parallel board of advisors — standing seven plus topic-specific guests — that stress-tests any decision).",
+      "version": "0.2.0",
       "author": {
         "name": "Alex Lacroix"
       }
